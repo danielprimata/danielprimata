@@ -1,9 +1,7 @@
 # daniel primata
 
-physics undergraduate interested in **fundamental condensed matter physics**.
+physics undergraduate interested in **fundamental condensed matter physics** · quantum mechanics · statistical mechanics
 
-i write study notes and develop code for computational studies.
+i write notes and develop code for computational physics.
 
-**interests** · condensed matter · quantum mechanics · statistical mechanics
-
-**this profile** · physics notes · computational projects
+physics notes · computational projects
